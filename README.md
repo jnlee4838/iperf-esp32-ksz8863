@@ -12,7 +12,7 @@ if you would like to know esp32 ksz8863 dual Ethernet ev kit more [**HERE**](htt
 
 Iperf3 test result is amazing.\
 It's **nearlly 95 Mbps in both TCP and UDP as well as up and down links**.\
-But, Iperf2 test result is a little bit dissapointing...\
+But, Iperf2 test result is a little bit dissapointing...\ --> ***you'd better use Iperf2.0.5 !!!, I don't have a time now. but, obiously Iperf2.2.1 is not compatible with esp32 Iperf example***
 I don't still understand the result. I think it is not accurate, in my opinion.
 
 It's ***nearlly 90Mbps in UDP***.\
